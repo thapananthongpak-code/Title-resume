@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thapanan Thongpak | Title-resume</title>
+    <link rel="stylesheet" href="CSS/ced.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="light-mode">
+
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <div class="bubbles">
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+    </div>
+
+    <nav>
+        <div class="logo hover-target">MENU</div>
+        
+        <div class="controls">
+            <button onclick="toggleTheme()" title="Toggle Theme" class="hover-target"><i class="fa-solid fa-moon"></i></button>
+            <button onclick="toggleLang()" title="Switch Language" class="hover-target">TH/EN</button>
+            <button onclick="adjustFontSize(1)" title="Increase Font" class="hover-target">+</button>
+            <button onclick="adjustFontSize(-1)" title="Decrease Font" class="hover-target">-</button>
+            <div class="hamburger hover-target" onclick="toggleMenu()">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about" class="hover-target" data-en="About Me" data-th="เกี่ยวกับฉัน">About Me</a></li>
+            <li><a href="#education" class="hover-target" data-en="Education" data-th="การศึกษา">Education</a></li>
+            <li><a href="#skills" class="hover-target" data-en="Skills" data-th="ทักษะ">Skills</a></li>
+            <li><a href="#projects" class="hover-target" data-en="Projects" data-th="ผลงาน">Projects</a></li>
+            <li><a href="#contact" class="hover-target" data-en="Contact" data-th="ติดต่อ">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1 class="hover-target" data-en="Welcome" data-th="ยินดีต้อนรับ">Welcome</h1>
+        <p class="subtitle hover-target" data-en="I'm Thapanan Thongpak" data-th="ผมชื่อ ฐปนรรฆ์ ธงภักดิ์">I'm Thapanan Thongpak</p>
+        <a href="#contact" class="btn hover-target" data-en="Contact Me" data-th="ติดต่อฉัน">Contact Me</a>
+    </header>
+
+    <section id="about" class="container">
+        <h2 class="section-title hover-target" data-en="About Me" data-th="เกี่ยวกับฉัน">About Me</h2>
+        <div class="about-content">
+            <div class="about-img hover-target">
+                <img src="images/profile.jpg" alt="Thapanan Profile" onerror="this.src='https://via.placeholder.com/300x300?text=Check+Path+images/profile.jpg'">
+            </div>
+            <div class="about-text hover-target">
+                <p data-en="Dedicated and self-motivated Computer Technology student (2nd Year) with a strong passion for continuous self-improvement. Eager to adapt to professional work culture, learn new technologies, and apply technical knowledge to solve real-world problems. Open to feedback and committed to delivering high-quality results. Seeking a Summer Internship opportunity at Sirisoft to acquire professional skills and contribute to the team. (Available: April 20, 2026 – June 16, 2026)" 
+                   data-th="นักศึกษาเทคโนโลยีคอมพิวเตอร์ (ปี 2) ที่มีความมุ่งมั่นและกระตือรือร้นในการพัฒนาตนเองอย่างต่อเนื่อง พร้อมที่จะปรับตัวเข้ากับวัฒนธรรมการทำงานแบบมืออาชีพ เรียนรู้เทคโนโลยีใหม่ๆ และนำความรู้ทางเทคนิคมาใช้แก้ปัญหาจริง เปิดรับคำติชมและมุ่งมั่นที่จะส่งมอบผลงานที่มีคุณภาพ ต้องการโอกาสฝึกงานภาคฤดูร้อนที่ Sirisoft เพื่อเรียนรู้ทักษะวิชาชีพและเป็นส่วนหนึ่งของทีม (สามารถฝึกงานได้ตั้งแต่วันที่ 20 เมษายน 2569 – 16 มิถุนายน 2569)">
+                   Dedicated and self-motivated Computer Technology student (2nd Year) with a strong passion for continuous self-improvement. Eager to adapt to professional work culture, learn new technologies, and apply technical knowledge to solve real-world problems. Open to feedback and committed to delivering high-quality results. Seeking a Summer Internship opportunity at Sirisoft to acquire professional skills and contribute to the team. (Available: April 20, 2026 – June 16, 2026)
+                </p>
+                
+                <div class="personal-details" style="margin-top: 20px;">
+                    <p data-en="Age: 19 | Nationality: Thai | Date of Birth: April 3, 2006" 
+                       data-th="อายุ: 19 | สัญชาติ: ไทย | วันเกิด: 3 เมษายน 2549">
+                       <strong>Age:</strong> 19 | <strong>Nationality:</strong> Thai | <strong>Date of Birth:</strong> April 3, 2006
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="container">
+        <h2 class="section-title hover-target" data-en="Education" data-th="การศึกษา">Education</h2>
+        <div class="card-grid">
+            <div class="card hover-target">
+                <h3 data-en="KMUTNB | Bangkok, Thailand" data-th="มจพ. | กรุงเทพฯ">KMUTNB | Bangkok, Thailand</h3>
+                <p class="date" data-en="July 2024 – Present (Current 2nd Year Student)" data-th="กรกฎาคม 2567 – ปัจจุบัน (นักศึกษาชั้นปีที่ 2)">July 2024 – Present (Current 2nd Year Student)</p>
+                <p data-en="Bachelor of Science in Industrial Education (Computer Technology)" data-th="ปริญญาตรี ครุศาสตร์อุตสาหกรรมบัณฑิต (เทคโนโลยีคอมพิวเตอร์)">Bachelor of Science in Industrial Education (Computer Technology)</p>
+                <p style="font-size: 0.9rem; color: #666; margin-top: 5px;" 
+                   data-en="Faculty of Technical Education, Department of Computer Education." 
+                   data-th="คณะครุศาสตร์อุตสาหกรรม ภาควิชาคอมพิวเตอร์ศึกษา">
+                   Faculty of Technical Education, Department of Computer Education.
+                </p>
+            </div>
+            <div class="card hover-target">
+                <h3 data-en="Yothinburana School" data-th="โรงเรียนโยธินบูรณะ">Yothinburana School</h3>
+                <p class="date" data-en="Graduated" data-th="จบการศึกษา">Graduated</p>
+                <p data-en="High School Diploma (Mathematics-English Program)" data-th="มัธยมศึกษาตอนปลาย (แผนการเรียน คณิต-อังกฤษ)">High School Diploma (Mathematics-English Program)</p>
+            </div>
+            <div class="card hover-target">
+                <h3 data-en="Patai Udom Suksa School" data-th="โรงเรียนไผทอุดมศึกษา">Patai Udom Suksa School</h3>
+                <p class="date" data-en="Graduated" data-th="จบการศึกษา">Graduated</p>
+                <p data-en="Primary Education (Intensive Language Program - ILP)" data-th="ประถมศึกษา (หลักสูตรภาษาเข้มข้น - ILP)">Primary Education (Intensive Language Program - ILP)</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="container">
+        <h2 class="section-title hover-target" data-en="Technical Skills" data-th="ทักษะ">Technical Skills</h2>
+        <div class="skills-wrapper">
+            <div class="skill-category hover-target">
+                <h3 data-en="Programming Languages (Basic)" data-th="ภาษาโปรแกรม (พื้นฐาน)">Programming Languages (Basic)</h3>
+                <div class="tags">
+                    <span>Java</span><span>C</span><span>C++</span><span>Python</span><span>SQL</span>
+                </div>
+            </div>
+            <div class="skill-category hover-target">
+                <h3 data-en="Web Technologies (Basic)" data-th="เทคโนโลยีเว็บ (พื้นฐาน)">Web Technologies (Basic)</h3>
+                <div class="tags">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+            </div>
+            <div class="skill-category hover-target">
+                <h3 data-en="Soft Skills" data-th="ทักษะเสริม">Soft Skills</h3>
+                <div class="tags" data-en-tags="Adaptability, Problem Solving, Work under Pressure, Continuous Learning, Diligence & Patience" data-th-tags="การปรับตัว, การแก้ปัญหา, การทำงานภายใต้แรงกดดัน, การเรียนรู้อย่างต่อเนื่อง, ความขยันและอดทน">
+                    <span>Adaptability</span><span>Problem Solving</span><span>Work under Pressure</span><span>Continuous Learning</span><span>Diligence & Patience</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2 class="section-title hover-target" data-en="Selected Projects" data-th="โปรเจกต์ที่น่าสนใจ">Selected Projects</h2>
+        <div class="card-grid">
+            <div class="card hover-target">
+                <h3 data-en="Personal Tech Blog (Web Development)" data-th="บล็อกเทคโนโลยีส่วนตัว (Web Development)">Personal Tech Blog (Web Development)</h3>
+                <p data-en="Developed a personal blog titled 'Thapanan's Story' to document learning progress and share technical knowledge with the community." 
+                   data-th="พัฒนาบล็อกส่วนตัวชื่อ 'Thapanan's Story' เพื่อบันทึกความก้าวหน้าในการเรียนรู้และแบ่งปันความรู้ทางเทคนิค">
+                   Developed a personal blog titled "Thapanan's Story" to document learning progress and share technical knowledge with the community.
+                </p>
+                <a href="https://thapananthongpak-code.github.io/Title-blog/" target="_blank" class="project-link hover-target" 
+                   data-en="View Blog &rarr;" data-th="ดูบล็อก &rarr;">View Blog &rarr;</a>
+            </div>
+            <div class="card hover-target">
+                <h3 data-en="GitHub Repository (Code Portfolio)" data-th="คลังโค้ด GitHub (Code Portfolio)">GitHub Repository (Code Portfolio)</h3>
+                <p data-en="A collection of coding projects and exercises demonstrating proficiency in Web Development." 
+                   data-th="รวบรวมโปรเจกต์โค้ดและแบบฝึกหัดที่แสดงให้เห็นถึงความชำนาญในการพัฒนาเว็บ">
+                   A collection of coding projects and exercises demonstrating proficiency in Web Development.
+                </p>
+                <a href="https://github.com/thapananthongpak-code" target="_blank" class="project-link hover-target" 
+                   data-en="View GitHub &rarr;" data-th="ดู GitHub &rarr;">View GitHub &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container footer-section">
+        <h2 class="section-title hover-target" data-en="Contact Information" data-th="ข้อมูลติดต่อ">Contact Information</h2>
+        <div class="contact-info hover-target">
+            <p style="font-weight: bold; font-size: 1.5rem; margin-bottom: 20px;" 
+               data-en="THAPANAN THONGPAK" data-th="ฐปนรรฆ์ ธงภักดิ์">THAPANAN THONGPAK</p>
+            <p><i class="fa-solid fa-phone"></i> (+66) 86-392-5137</p>
+            <p><i class="fa-solid fa-envelope"></i> thapananthongpak@gmail.com</p>
+            <p><a href="https://github.com/thapananthongpak-code" target="_blank" class="hover-target" style="text-decoration: none; color: inherit;"><i class="fa-brands fa-github"></i> github.com/thapananthongpak-code</a></p>
+            <p><a href="https://thapananthongpak-code.github.io/Title-blog/" target="_blank" class="hover-target" style="text-decoration: none; color: inherit;" 
+               data-en="My Blog" data-th="บล็อกของฉัน"><i class="fa-solid fa-globe"></i> My Blog</a></p>
+        </div>
+        <p class="copyright" 
+           data-en="© 2026 Thapanan Thongpak. Designed for Sirisoft Internship Application." 
+           data-th="© 2026 ฐปนรรฆ์ ธงภักดิ์ ออกแบบสำหรับการสมัครฝึกงาน Sirisoft">
+           © 2026 Thapanan Thongpak. Designed for Sirisoft Internship Application.
+        </p>
+    </section>
+
+    <button id="backToTop" title="Go to top" class="hover-target" onclick="topFunction()">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script>
+        const cursorDot = document.querySelector("[data-cursor-dot]");
+        const cursorOutline = document.querySelector("[data-cursor-outline]");
+        const hoverTargets = document.querySelectorAll(".hover-target");
+
+        window.addEventListener("mousemove", function (e) {
+            const posX = e.clientX;
+            const posY = e.clientY;
+            cursorDot.style.left = `${posX}px`;
+            cursorDot.style.top = `${posY}px`;
+            cursorOutline.animate({
+                left: `${posX}px`,
+                top: `${posY}px`
+            }, { duration: 500, fill: "forwards", easing: "ease-out" });
+        });
+
+        hoverTargets.forEach(target => {
+            target.addEventListener("mouseenter", () => {
+                cursorOutline.classList.add("cursor-hover");
+            });
+            target.addEventListener("mouseleave", () => {
+                cursorOutline.classList.remove("cursor-hover");
+            });
+        });
+
+        let mybutton = document.getElementById("backToTop");
+        window.onscroll = function() {scrollFunction()};
+        function scrollFunction() {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                mybutton.classList.add("show");
+            } else {
+                mybutton.classList.remove("show");
+            }
+        }
+        function topFunction() {
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        }
+
+        function toggleMenu() {
+            const nav = document.getElementById('navLinks');
+            nav.classList.toggle('active');
+        }
+
+        function toggleTheme() {
+            const body = document.body;
+            const icon = document.querySelector('.controls button i');
+            if (body.classList.contains('light-mode')) {
+                body.classList.remove('light-mode');
+                body.classList.add('dark-mode');
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+            } else {
+                body.classList.remove('dark-mode');
+                body.classList.add('light-mode');
+                icon.classList.remove('fa-sun');
+                icon.classList.add('fa-moon');
+            }
+        }
+
+        let currentFontSize = 100;
+        function adjustFontSize(amount) {
+            currentFontSize += amount * 10;
+            if (currentFontSize < 80) currentFontSize = 80;
+            if (currentFontSize > 130) currentFontSize = 130;
+            document.documentElement.style.fontSize = currentFontSize + '%';
+        }
+
+        let isEnglish = true;
+        function toggleLang() {
+            isEnglish = !isEnglish;
+            const elements = document.querySelectorAll('[data-en]');
+            elements.forEach(el => {
+                if (el.children.length > 0 || el.innerHTML.includes('<')) {
+                    el.innerHTML = isEnglish ? el.getAttribute('data-en') : el.getAttribute('data-th');
+                    if (el.querySelector('i') === null && el.getAttribute('data-en').includes('My Blog')) {
+                         el.innerHTML = '<i class="fa-solid fa-globe"></i> ' + (isEnglish ? el.getAttribute('data-en') : el.getAttribute('data-th'));
+                    }
+                } else {
+                    el.innerText = isEnglish ? el.getAttribute('data-en') : el.getAttribute('data-th');
+                }
+            });
+
+             const softSkillsContainer = document.querySelector('.skill-category .tags[data-en-tags]');
+             if (softSkillsContainer) {
+                 const tagsString = isEnglish ? softSkillsContainer.getAttribute('data-en-tags') : softSkillsContainer.getAttribute('data-th-tags');
+                 const tagsArray = tagsString.split(', ');
+                 softSkillsContainer.innerHTML = '';
+                 tagsArray.forEach(tag => {
+                     const span = document.createElement('span');
+                     span.innerText = tag;
+                     softSkillsContainer.appendChild(span);
+                 });
+             }
+        }
+    </script>
+</body>
